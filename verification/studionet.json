@@ -1,0 +1,93 @@
+{
+  "project": "HandoffDesk",
+  "network": "Studionet",
+  "chain_id": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "deployment_method": "GenLayer Studio hosted RPC (GenLayerJS)",
+  "author": "0x8eb189b88631898a93f165ee83223c048fdef123",
+  "source_sha256": "1dfd3275e00f5685e3be46de0ceec41f7f0318afb20bfa885020d451b621d59f",
+  "transactions": {
+    "deployment": {
+      "hash": "0xbd9098d6d82f0d3c683a80033ab6b0f20cd4355de7b6e5f4e127380925176261",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xbd9098d6d82f0d3c683a80033ab6b0f20cd4355de7b6e5f4e127380925176261",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4"
+    },
+    "brief": {
+      "hash": "0xd0eab80de5e318a6dbe896b3eadad8531c38b883f64e90d0549f6f1e45b8982a",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0xd0eab80de5e318a6dbe896b3eadad8531c38b883f64e90d0549f6f1e45b8982a",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4",
+      "record_id": "8b978584c969827ce9511f0c645f14f4e4a7a4205d3226fa86404a49106c93c9"
+    },
+    "incomplete": {
+      "hash": "0x2989f7d6e5899c064a900b57bfab252b31ae2140114094c378c0d7b27192bc0b",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2989f7d6e5899c064a900b57bfab252b31ae2140114094c378c0d7b27192bc0b",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4",
+      "record_id": "b4dc67f4272bbab4c59e337c4e6e61b8a0dd5fdc9a98e8e18bedfb8f8478dbff"
+    },
+    "complete": {
+      "hash": "0x2212da342eb56aacf25d1fe3433c7931673e0d24cd6d62f8c825aa80f79fd69d",
+      "status": "FINALIZED",
+      "explorer_url": "https://explorer-studio.genlayer.com/tx/0x2212da342eb56aacf25d1fe3433c7931673e0d24cd6d62f8c825aa80f79fd69d",
+      "execution": "FINISHED_WITH_RETURN",
+      "contract_address": "0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4",
+      "record_id": "12d16aeddef294d7c50d12999191f3cdc4b8df50ed05af15e2cbe69aa470bd50"
+    }
+  },
+  "reviews": [
+    {
+      "brief_id": "8b978584c969827ce9511f0c645f14f4e4a7a4205d3226fa86404a49106c93c9",
+      "brief_sha256": "d37ce42a8022c5f54137ff65ecd5682bc56cdfe8c3302561205610211b9b8904",
+      "digest": "60dfa2b4d7b791724615d68bd3029e97ae76c2ad0a0d462e31c5a77a6bee4c85",
+      "id": "b4dc67f4272bbab4c59e337c4e6e61b8a0dd5fdc9a98e8e18bedfb8f8478dbff",
+      "policy": "handoffdesk/evidence-checklist/1",
+      "results": [
+        "MET",
+        "MISSING"
+      ],
+      "schema": "handoffdesk/review/1",
+      "submitter": "0x8eb189b88631898a93f165ee83223c048fdef123",
+      "text": "Final artboard: 210 x 297 mm. The exports are ready for the print team.",
+      "text_sha256": "c4785469c3e38827e2f9ea1cbd9f33591ca4a5432082af86ff6a56db7f96a671",
+      "verdict": "REVISION_REQUIRED"
+    },
+    {
+      "brief_id": "8b978584c969827ce9511f0c645f14f4e4a7a4205d3226fa86404a49106c93c9",
+      "brief_sha256": "d37ce42a8022c5f54137ff65ecd5682bc56cdfe8c3302561205610211b9b8904",
+      "digest": "cdeb8ce2cdad874b4e941f9ae5c8cfb54f04db5bdf06cdaeee28ba7b6696671f",
+      "id": "12d16aeddef294d7c50d12999191f3cdc4b8df50ed05af15e2cbe69aa470bd50",
+      "policy": "handoffdesk/evidence-checklist/1",
+      "results": [
+        "MET",
+        "MET"
+      ],
+      "schema": "handoffdesk/review/1",
+      "submitter": "0x8eb189b88631898a93f165ee83223c048fdef123",
+      "text": "The final poster is A4 (210 x 297 mm). Final exports: press-ready PDF and transparent PNG.",
+      "text_sha256": "8060ea56eb48c5cbc4144a8ac335eb6a9b69bebfca70b4cacf2496906cf890ab",
+      "verdict": "READY"
+    }
+  ],
+  "briefs": [
+    {
+      "author": "0x8eb189b88631898a93f165ee83223c048fdef123",
+      "criteria": [
+        "Include the exact final print dimensions with a unit.",
+        "List two distinct final export formats by name."
+      ],
+      "id": "8b978584c969827ce9511f0c645f14f4e4a7a4205d3226fa86404a49106c93c9",
+      "policy": "handoffdesk/evidence-checklist/1",
+      "schema": "handoffdesk/brief/1",
+      "title": "Workshop poster handoff"
+    }
+  ],
+  "contract_address": "0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4",
+  "onchain_source_sha256": "1dfd3275e00f5685e3be46de0ceec41f7f0318afb20bfa885020d451b621d59f",
+  "studio_url": "https://studio.genlayer.com/contracts?import-contract=0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4",
+  "explorer_url": "https://explorer-studio.genlayer.com/address/0xCb33f7A41D00e130220EA143F2aDb2e13FDb14e4"
+}

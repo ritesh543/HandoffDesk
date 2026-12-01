@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c37">
+  <meta name="description" content="Create a checklist and assess a written handoff using GenLayer Studionet.">
+  <title>HandoffDesk | Review a handoff</title>
+</head>
+<body>
+  <header class="top">
+    <div class="frame top-inner">
+      <a class="brand" href="#"><span class="brand-mark" aria-hidden="true"></span>HandoffDesk</a>
+      <nav aria-label="Workspace"><a href="#example">Example</a><a href="#submit">Submit text</a></nav>
+      <button id="wallet" class="button quiet">Connect wallet</button>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="frame hero-inner">
+      <div><h1>Is the handoff ready?</h1><p>Set two acceptance criteria, check the delivered text, and share a receipt for each decision.</p></div>
+      <div class="network"><span class="eyebrow">Intelligent Contract</span><p id="network">GenLayer Studionet</p></div>
+    </div>
+  </section>
+  <main class="frame">
+    <p id="message" role="status" class="message" hidden></p>
+    <div id="pending" class="pending" hidden><a id="tx-link" target="_blank" rel="noreferrer">Open transaction</a><button class="button quiet" id="check-status">Check status</button></div>
+    <section class="section" id="example" aria-labelledby="example-heading">
+      <div class="section-head"><h2 id="example-heading">Workshop poster example</h2><div id="example-buttons" class="switcher"></div></div>
+      <div class="review-grid">
+        <aside class="panel checklist" id="brief"><h3>Acceptance criteria</h3><p>Open a brief to load its checklist.</p></aside>
+        <article class="panel" id="result" aria-live="polite"><h3>Reviewed handoff</h3><p>Choose a review to see its receipt.</p></article>
+      </div>
+    </section>
+    <section class="section review-grid" id="submit" aria-label="Submit and create brief">
+      <form class="panel" id="review-form">
+        <h2>Submit handoff text</h2>
+        <label for="brief-id">Brief ID</label>
+        <input id="brief-id" required pattern="[0-9a-f]{64}" placeholder="Paste the 64-character brief ID">
+        <label for="evidence">Handoff text</label>
+        <textarea id="evidence" required minlength="12" maxlength="1500" rows="4" placeholder="Paste the substantive text you want reviewed"></textarea>
+        <p class="small">The contract evaluates the submitted text. Handoffs are public and writes use test GEN.</p>
+        <button type="submit" class="button primary" data-write>Review handoff</button>
+      </form>
+      <form class="panel" id="brief-form">
+        <h2>Create a brief</h2>
+        <label for="title">Title</label><input id="title" required minlength="4" maxlength="100" placeholder="Workshop poster handoff">
+        <label for="criterion-a">First criterion</label><input id="criterion-a" required minlength="8" maxlength="190">
+        <label for="criterion-b">Second criterion</label><input id="criterion-b" required minlength="8" maxlength="190">
+        <button type="submit" class="button quiet" data-write>Create on Studionet</button>
+      </form>
+    </section>
+    <form class="panel lookup" id="lookup-form">
+      <h2>Open an on-chain record</h2>
+      <select id="lookup-kind" aria-label="Record type"><option value="review">Receipt</option><option value="brief">Brief</option></select>
+      <input id="lookup-id" aria-label="Record ID" required pattern="[0-9a-f]{64}" placeholder="Paste the 64-character record ID">
+      <button class="button quiet" type="submit">Open</button>
+    </form>
+  </main>
+  <footer class="frame footer"><span>HandoffDesk · Text-based acceptance review</span></footer>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
